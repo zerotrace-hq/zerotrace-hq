@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 81,
-  "latest_version_name": "3.0.1",
-  "min_required_version_code": 1,
-  "apk_url": "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.0.1/WA_RuntimeKit_3.0.1_release.apk",
-  "changelog": "### ⚡ WA RuntimeKit v3.0.1 Hotfix & Refinement\n- **Pure English Resource Overhaul:** Purged all 12 foreign language directories, reducing binary size to 32.6 MB.\n- **Complete Branding Purge:** Renamed legacy notification channels to wa_runtimekit and removed all waenhancer traces.\n- **Live Revoked Vault Telemetry:** Revoked Vault card now displays dynamic SQLite message count from DelMessageStore.\n- **Safe AntiUpdater:** Gated update blocker behind disable_wa_updates toggle to allow official WhatsApp updates.\n- **120 FPS Message Scrolling:** In-memory caching for anti-revoke preference values to eliminate UI-thread Binder queries.\n- **Thread Safety:** Atomic volatile runtime configuration to prevent multi-process state corruption.\n",
-  "force_update": false,
-  "auto_update": false
+    "latest_version_code":  82,
+    "latest_version_name":  "3.0.2",
+    "min_required_version_code":  1,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.0.2/WA_RuntimeKit_3.0.2_release.apk",
+    "changelog":  "### WA RuntimeKit v3.0.2 — WhatsApp 2.26.49 / 2.27.1 Compatibility \u0026 Fixes\n- **AntiRevoke Group Admin Fix:** Walks revoke subclasses up to FMessage for the first non-static non-empty String field instead of hardcoded A01.\n- **AntiRevoke Icon Fallback \u0026 Bounded Caches:** Always marks revoked messages with the deleted icon for any non-text active mode; caps L1 caches at 2,000 entries (LRU).\n- **WhatsApp 2.26.49.93+ Tab Names:** Checks TabsPagerAdapter and override exception strings before resource IDs.\n- **WhatsApp 2.27.1+ Unobfuscator Finders:** Hardened loadViewOnceDownloadMenuMethod and loadAntiRevokeFStatusMethod.\n- **Status Mapper Fix:** Fixed WppCore.ensureStatusToMessageMapperCreated() discarding the created instance.\n- **Resource Safety \u0026 Contrast:** Unified ContactVerify and Stickers strings via moduleContext; readable light-theme colors.\n- **UpdateChecker Fix:** Compares latest_version_code with semver fallback and honors apk_url.",
+    "force_update":  false,
+    "auto_update":  false
 }
