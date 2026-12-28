@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  86,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.0/WA_RuntimeKit_3.2.0_release.apk",
-    "latest_version_name":  "3.2.0",
-    "changelog":  "New WA \u003e_ logo, Compose BOM 2026.06.01, Revoked Vault viewer, live diagnostics \u0026 cache rebuild, JSON backup/restore, per-chat privacy, clickable ticks, lazy bridge RAM trim, 12h default \u0026 Vector-aligned UI polish."
+    "latest_version_code":  87,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.1/WA_RuntimeKit_3.2.1_release.apk",
+    "latest_version_name":  "3.2.1",
+    "changelog":  "Safe R8 shrinking cuts APK 72.5% (27.43 MB -\u003e 7.53 MB) with faster 169 ms warm hook load (0 errors, 0 warm DexKit opens)."
 }
