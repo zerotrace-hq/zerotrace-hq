@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  87,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.1/WA_RuntimeKit_3.2.1_release.apk",
-    "latest_version_name":  "3.2.1",
-    "changelog":  "Safe R8 shrinking cuts APK 72.5% (27.43 MB -\u003e 7.53 MB) with faster 169 ms warm hook load (0 errors, 0 warm DexKit opens)."
+    "latest_version_code":  88,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.2/WA_RuntimeKit_3.2.2_release.apk",
+    "latest_version_name":  "3.2.2",
+    "changelog":  "View-Once download button \u0026 auto-save, Watchlist notifications + saved history log (with BlockUnblockListener fix), and 9 newly unlocked toggles (HD media, status download, FLAG_SECURE, etc.)."
 }
