@@ -1,9 +1,6 @@
 {
-    "latest_version_code":  84,
-    "latest_version_name":  "3.1.0",
-    "min_required_version_code":  1,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.1.0/WA_RuntimeKit_3.1.0_release.apk",
-    "changelog":  "### WA RuntimeKit v3.1.0 — Indigo System UI\n\nComplete Material 3 Expressive redesign combining **ReSukiSU**\u0027s restrained tonal system, **Vector Manager**\u0027s signature hero treatment, and **RuntimeKit**\u0027s own Indigo identity — while keeping every `v3.0.3` performance gain intact.\n\n#### Highlights\n- **Vector-Style Home Hero:** Edge-to-edge `#9EAEE0 → #B7C4F7` rounded-bottom banner with subtle static `drawWithCache` circuit line-art, squircle shield badge, semantic emerald **Active** pill, live `WhatsApp` \u0026 `Business` compatibility footer, and 2×2 flat tonal action tiles.\n- **ReSukiSU Segmented Card System:** Flat `#FAF8FF` tonal groups on `#EEEDF4` canvas (`20.dp` outer / `4.dp` inner corners, `2.dp` gaps, zero shadows \u0026 zero thick borders) with bare `22.dp` monochrome icons.\n- **4 Fixed Bottom Nav Tabs:** Full-width docked M3 `NavigationBar` (**Home · Privacy · General · Customize**) with all labels always visible and zero horizontal shifting. `Style` and `Media` sit cleanly inside **Customize** behind a fixed segmented selector.\n- **Unified M3 Check/X Switch:** Single `ExpressiveSwitch` wrapper around Material 3 `Switch` with `✓` / `✕` thumb icons and `48×48dp` touch targets.\n- **Global In-Memory Feature Search:** Instant search across all toggles and keywords (e.g. `blue tick`, `forward`, `24h`) with direct navigation to the exact subpage.\n- **Edge-to-Edge \u0026 Themes:** `enableEdgeToEdge()` with proper inset handling, **System / Light / Dark** slate theme selector, and optional **Use device colors (Material You)** toggle on Android 12+.\n- **Cleanup:** Guarded `PreferenceManager#getDefaultSharedPreferencesMode` hook in `WppXposed` (eliminates `NoSuchMethodError` in Vector logs) and fixed `ignored_version_code` update persistence.\n\nSigned with `CN=Zero Trace` (SHA-256: `98:74:E1:F2:...C7:CC:A7`) — updates in-place cleanly over `v3.0.2` / `v3.0.3`.",
-    "force_update":  false,
-    "auto_update":  false
+    "latest_version_code":  86,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.0/WA_RuntimeKit_3.2.0_release.apk",
+    "latest_version_name":  "3.2.0",
+    "changelog":  "New WA \u003e_ logo, Compose BOM 2026.06.01, Revoked Vault viewer, live diagnostics \u0026 cache rebuild, JSON backup/restore, per-chat privacy, clickable ticks, lazy bridge RAM trim, 12h default \u0026 Vector-aligned UI polish."
 }
