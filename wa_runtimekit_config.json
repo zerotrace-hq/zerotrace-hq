@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  88,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.2/WA_RuntimeKit_3.2.2_release.apk",
-    "latest_version_name":  "3.2.2",
-    "changelog":  "View-Once download button \u0026 auto-save, Watchlist notifications + saved history log (with BlockUnblockListener fix), and 9 newly unlocked toggles (HD media, status download, FLAG_SECURE, etc.)."
+    "latest_version_code":  89,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.3/WA_RuntimeKit_3.2.3_release.apk",
+    "latest_version_name":  "3.2.3",
+    "changelog":  "Watched-number profile photo \u0026 about block/unblock heuristic monitor with live status, notifications \u0026 saved history; \u0027Go to first message\u0027 chat menu polish."
 }
