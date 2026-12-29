@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  91,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.5/WA_RuntimeKit_3.2.5_release.apk",
-    "latest_version_name":  "3.2.5",
-    "changelog":  "Sandbox-internal Chat Snapshot (General → Chat Snapshot) for Business \u0026 Personal: lock-free msgstore.db save, restore, undo \u0026 delete without root or SMS OTP."
+    "latest_version_code":  92,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.6/WA_RuntimeKit_3.2.6_release.apk",
+    "latest_version_name":  "3.2.6",
+    "changelog":  "One-tap Save Sent Media backup \u0026 auto-restore in Chat Snapshot (General → Chat Snapshot) plus compact single-screen layout."
 }
