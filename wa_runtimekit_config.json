@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  90,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.4/WA_RuntimeKit_3.2.4_release.apk",
-    "latest_version_name":  "3.2.4",
-    "changelog":  "Local ACP1 Restricted Chat bypass (keeps gallery save \u0026 chat export working; ACP2 untouched) and lock-safe Anti-Disappearing Messages upgrade."
+    "latest_version_code":  91,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.5/WA_RuntimeKit_3.2.5_release.apk",
+    "latest_version_name":  "3.2.5",
+    "changelog":  "Sandbox-internal Chat Snapshot (General → Chat Snapshot) for Business \u0026 Personal: lock-free msgstore.db save, restore, undo \u0026 delete without root or SMS OTP."
 }
