@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  93,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.7/WA_RuntimeKit_3.2.7_release.apk",
-    "latest_version_name":  "3.2.7",
-    "changelog":  "Save All Media in Chat Snapshot: incremental backup \u0026 auto-restore of all Received + Sent + Private + Voice Notes media (reuses existing Sent backup, 512 MB free-space guard)."
+    "latest_version_code":  94,
+    "changelog":  "Final flagship release: in-app Chat Snapshot How to Use guide, full Received + Sent media recovery, Undo Last Restore, updated README \u0026 website.",
+    "latest_version_name":  "3.3.0",
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.3.0/WA_RuntimeKit_3.3.0_release.apk"
 }
