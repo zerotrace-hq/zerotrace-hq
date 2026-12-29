@@ -1,6 +1,6 @@
 {
-    "latest_version_code":  89,
-    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.3/WA_RuntimeKit_3.2.3_release.apk",
-    "latest_version_name":  "3.2.3",
-    "changelog":  "Watched-number profile photo \u0026 about block/unblock heuristic monitor with live status, notifications \u0026 saved history; \u0027Go to first message\u0027 chat menu polish."
+    "latest_version_code":  90,
+    "apk_url":  "https://github.com/zerotrace-hq/WA-RuntimeKit/releases/download/v3.2.4/WA_RuntimeKit_3.2.4_release.apk",
+    "latest_version_name":  "3.2.4",
+    "changelog":  "Local ACP1 Restricted Chat bypass (keeps gallery save \u0026 chat export working; ACP2 untouched) and lock-safe Anti-Disappearing Messages upgrade."
 }
